@@ -11,6 +11,3 @@ Animación interactiva de un dragón en SVG que sigue el movimiento del puntero.
 
 © James Rios. Todos los derechos reservados sobre sus aportes al proyecto.
 
-## Créditos
-
-El diseño original del dragón se atribuye a GifHaas. [Dragon en DeviantArt](https://www.deviantart.com/gifhaas/art/Dragon-8681899)
