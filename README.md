@@ -1,6 +1,8 @@
 # Dragón Azul Claro
 
 Animación interactiva de un dragón en SVG que sigue el movimiento del puntero.
+DESARROLLO - LABORATORIO
+PRÁCTICA html5
 
 ## AUTOR DEL REPOSITORIO
 <table>
@@ -10,7 +12,7 @@ Animación interactiva de un dragón en SVG que sigue el movimiento del puntero.
     </td>
     <td valign="middle">
       <strong><code> JamesRios</code></strong><br>
-      Programador en formación <strong> REPOSITORIO - DRAGÓN AZUL </strong>.
+      Programador en formación <strong> | REPOSITORIO - DRAGÓN AZUL </strong>.
       <br><br>
       <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
     </td>
